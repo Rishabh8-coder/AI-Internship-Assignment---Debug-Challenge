@@ -1,0 +1,12 @@
+crewai==0.130.0
+crewai-tools==0.47.1
+fastapi==0.110.3
+numpy==2.1.0
+pandas==2.2.3
+pillow==10.4.0
+openai==1.68.2
+onnxruntime==1.22.0
+pydantic==2.11.10
+pydantic_core==2.33.2
+
+chromadb==1.1.1
